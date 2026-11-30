@@ -1,0 +1,15 @@
+# 模型权重与缓存 (首次运行自动下载，超 200MB 切勿提交 Git)
+.models/
+__pycache__/
+*.py[cod]
+
+# 运行期进程锁与个人语音诊断隐私数据
+.vibe_ptt.pid
+last_utterance.wav
+raw_mic_check.wav
+last_stats.json
+*.wav
+
+# 本地环境变量与密钥
+.env
+.env.*
